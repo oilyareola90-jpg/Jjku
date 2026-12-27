@@ -1,0 +1,9 @@
+pyautogui>=0.9.54
+Pillow>=10.0.0
+requests>=2.31.0
+pynput>=1.7.6
+sounddevice>=0.4.6
+numpy>=1.25.0
+scipy>=1.11.0
+PyQt5>=5.15.9
+opencv-python>=4.8.0
